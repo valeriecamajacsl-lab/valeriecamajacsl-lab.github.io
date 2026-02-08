@@ -1,0 +1,477 @@
+    :root {
+      --primary-turquoise: #40E0D0;
+      --secondary-coral: #FF6F61;
+      --accent-gold: #FFD700;
+      --dark-blue: #0D3B66;
+      --light-cream: #FFF8E7;
+    }
+    
+    html {
+      scroll-behavior: smooth;
+    }
+    .headerjajajaja {
+      background-image: url('https://www.caminorealantigua.com.gt/wp-content/uploads/2024/03/guatemala-7699582_1920-980x653.jpg');
+      padding: 6rem 0;
+    }
+    
+    body {
+      font-family: 'Nunito', sans-serif;
+      background-color: var(--light-cream);
+    }
+    
+    .hero-section {
+      background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://cdn.pixabay.com/photo/2018/04/07/17/26/antigua-guatemala-3299768_1280.jpg');
+      background-size: cover;
+      background-position: center;
+      height: 80vh;
+    }
+    .home-button {
+      background-color: white;
+      color: var(--dark-blue);
+      padding: 0.75rem 1.5rem;
+      border-radius: 9999px;
+      font-weight: bold;
+      transition: all 0.3s ease;
+    }
+    
+    .nav-sticky {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background-color: rgba(13, 59, 102, 0.95);
+      backdrop-filter: blur(5px);
+      border-bottom: 3px solid var(--accent-gold);
+    }
+    
+    .nav-link {
+      position: relative;
+      color: white;
+      padding: 0.75rem 1.25rem;
+      transition: all 0.3s ease;
+    }
+    
+    .nav-link:hover {
+      color: var(--accent-gold);
+    }
+    
+    .nav-link::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      width: 0;
+      height: 2px;
+      background-color: var(--accent-gold);
+      transition: all 0.3s ease;
+      transform: translateX(-50%);
+    }
+    
+    .nav-link:hover::after {
+      width: 70%;
+    }
+    
+    .section-header {
+      position: relative;
+      padding-bottom: 1rem;
+      margin-bottom: 2rem;
+    }
+    
+    .section-header::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 60px;
+      height: 4px;
+      background-color: var(--secondary-coral);
+    }
+    
+    .section-container {
+      background-color: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+      padding: 2rem;
+      margin-bottom: 3rem;
+      border-top: 5px solid var(--primary-turquoise);
+    }
+    
+    .section-bg {
+      position: relative;
+      padding: 4rem 0;
+    }
+    
+    .section-bg::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background-image: url('https://cdn.pixabay.com/photo/2017/10/18/19/48/pattern-2865350_1280.jpg');
+      background-size: 200px;
+      opacity: 0.07;
+      z-index: -1;
+    }
+    
+    .timeline-container {
+      position: relative;
+    }
+    
+    .timeline-container::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: calc(50% - 2px);
+      width: 4px;
+      height: 100%;
+      background-color: var(--primary-turquoise);
+    }
+    
+    .timeline-item {
+      position: relative;
+      margin-bottom: 2rem;
+    }
+    .footer-styles {
+      background-color: var(--dark-blue);
+      color: white;
+      padding: 2rem 0;
+    }
+    
+    .timeline-dot {
+      position: absolute;
+      left: 50%;
+      top: 20px;
+      transform: translateX(-50%);
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background-color: var(--accent-gold);
+      border: 4px solid var(--primary-turquoise);
+      z-index: 2;
+    }
+    
+    .timeline-content {
+      position: relative;
+      width: calc(50% - 30px);
+      background-color: white;
+      padding: 1.5rem;
+      border-radius: 8px;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    }
+    
+    .timeline-left {
+      margin-right: auto;
+    }
+    
+    .timeline-right {
+      margin-left: auto;
+    }
+    
+    .timeline-left::after,
+    .timeline-right::after {
+      content: '';
+      position: absolute;
+      top: 20px;
+      width: 25px;
+      height: 2px;
+      background-color: var(--primary-turquoise);
+    }
+    
+    .timeline-left::after {
+      right: -25px;
+    }
+    
+    .timeline-right::after {
+      left: -25px;
+    }
+    
+    .adventure-card {
+      border-radius: 10px;
+      overflow: hidden;
+      transition: transform 0.3s ease;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+    
+    .adventure-card:hover {
+      transform: translateY(-10px);
+    }
+    
+    .adventure-card img {
+      transition: transform 0.5s ease;
+    }
+    
+    .adventure-card:hover img {
+      transform: scale(1.05);
+    }
+    
+    .restaurant-card {
+      border-radius: 10px;
+      overflow: hidden;
+      transition: all 0.3s ease;
+    }
+    
+    .restaurant-card:hover {
+      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+    }
+    
+    .filter-btn {
+      background-color: white;
+      border: 1px solid #e2e8f0;
+      border-radius: 9999px;
+      padding: 0.5rem 1.25rem;
+      transition: all 0.2s ease;
+    }
+    
+    .filter-btn:hover, .filter-btn.active {
+      background-color: var(--primary-turquoise);
+      color: white;
+    }
+    
+    .accordion-item {
+      border-bottom: 1px solid #e2e8f0;
+    }
+    
+    .accordion-header {
+      padding: 1.25rem;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    
+    .accordion-header:hover {
+      background-color: #f7fafc;
+    }
+    
+    .accordion-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease;
+    }
+    
+    .accordion-content.active {
+      max-height: 500px;
+    }
+    
+    .church-card {
+      min-width: 280px;
+      border-radius: 10px;
+      margin-right: 1.5rem;
+      flex: 0 0 auto;
+      overflow: hidden;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease;
+    }
+    
+    .church-card:hover {
+      transform: translateY(-5px);
+    }
+    
+    .neighborhood-card {
+      border-radius: 10px;
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    
+    .neighborhood-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+    }
+    
+    .tab-button {
+      padding: 0.75rem 1.25rem;
+      border-bottom: 3px solid transparent;
+      transition: all 0.3s ease;
+    }
+    
+    .tab-button.active {
+      border-bottom-color: var(--primary-turquoise);
+      color: var(--dark-blue);
+      font-weight: bold;
+    }
+    
+    .tab-content {
+      display: none;
+    }
+    
+    .tab-content.active {
+      display: block;
+    }
+    
+    .filter-pill {
+      background-color: var(--primary-turquoise);
+      color: white;
+      border-radius: 9999px;
+      padding: 0.5rem 1rem;
+      display: inline-flex;
+      align-items: center;
+      margin-right: 0.5rem;
+      margin-bottom: 0.5rem;
+      cursor: pointer;
+    }
+    
+    .filter-pill .remove {
+      margin-left: 0.5rem;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background-color: rgba(255,255,255,0.3);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.75rem;
+      transition: background-color 0.2s ease;
+    }
+    
+    .filter-pill .remove:hover {
+      background-color: rgba(255,255,255,0.5);
+    }
+    
+    .range-slider .noUi-connect {
+      background-color: var(--primary-turquoise);
+    }
+    
+    .range-slider .noUi-handle {
+      background-color: var(--primary-turquoise);
+      border-radius: 50%;
+      box-shadow: none;
+    }
+    
+    .loading-spinner {
+      border: 4px solid rgba(255, 255, 255, 0.3);
+      border-radius: 50%;
+      border-top: 4px solid var(--primary-turquoise);
+      width: 30px;
+      height: 30px;
+      animation: spin 1s linear infinite;
+      margin: 20px auto;
+    }
+    
+    @keyframes spin {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+    
+    .modal {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background-color: rgba(0, 0, 0, 0.5);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      z-index: 100;
+      opacity: 0;
+      visibility: hidden;
+      transition: all 0.3s ease;
+    }
+    
+    .modal.active {
+      opacity: 1;
+      visibility: visible;
+    }
+    
+    .modal-content {
+      background-color: white;
+      border-radius: 10px;
+      padding: 2rem;
+      max-width: 600px;
+      width: 90%;
+      max-height: 90vh;
+      overflow-y: auto;
+      transform: translateY(-50px);
+      transition: transform 0.3s ease;
+    }
+    
+    .modal.active .modal-content {
+      transform: translateY(0);
+    }
+    
+    .swiper {
+      width: 100%;
+      height: 100%;
+    }
+    
+    .swiper-pagination-bullet-active {
+      background-color: var(--primary-turquoise);
+    }
+    
+    .swiper-button-prev,
+    .swiper-button-next {
+      color: var(--primary-turquoise);
+    }
+    
+    .decorative-border::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 10px;
+      background: linear-gradient(90deg, var(--primary-turquoise), var(--secondary-coral), var(--accent-gold));
+      border-radius: 5px 5px 0 0;
+    }
+    
+    .map-container {
+      height: 400px;
+      width: 100%;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+    
+    @media (max-width: 768px) {
+      .timeline-container::before {
+        left: 20px;
+      }
+      
+      .timeline-dot {
+        left: 20px;
+      }
+      
+      .timeline-content {
+        width: calc(100% - 50px);
+        margin-left: 50px !important;
+      }
+      
+      .timeline-left::after,
+      .timeline-right::after {
+        left: 20px;
+        width: 30px;
+      }
+      
+      .nav-link {
+        padding: 0.5rem 0.75rem;
+        font-size: 0.9rem;
+      }
+    }
+    
+    @media (max-width: 480px) {
+      .section-container {
+        padding: 1.5rem;
+      }
+      
+      .hero-section {
+        height: 60vh;
+      }
+      
+      .nav-sticky {
+        overflow-x: auto;
+        white-space: nowrap;
+        -webkit-overflow-scrolling: touch;
+      }
+    }
+    
+    .amenity-icon {
+      width: 24px;
+      height: 24px;
+      margin-right: 8px;
+      color: var(--primary-turquoise);
+    }
+    
+    .stars {
+      color: var(--accent-gold);
+    }

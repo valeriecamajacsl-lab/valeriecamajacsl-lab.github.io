@@ -1,0 +1,885 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script src="scripts.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Discover Antigua Guatemala - Your Ultimate Tourist Guide</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/daterangepicker/daterangepicker.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  </style>
+</head>
+
+<body>
+  <section class="headerjajajaja">
+    <div class="text-center text-white px-4">
+      <h1 class="text-5xl md:text-6xl font-bold mb-4">Explore Antigua Guatemala</h1>
+      <p class="text-xl md:text-2xl mb-8">Discover the colonial gem of Central America</p>
+      <a href="#history" class="home-button">Start Exploring</a>
+    </div>
+  </section>
+
+  <nav class="nav-sticky py-2">
+    <div class="container mx-auto overflow-x-auto">
+      <ul class="flex justify-between md:justify-center space-x-2 md:space-x-6">
+        <li><a href="#history" class="nav-link">History</a></li>
+        <li><a href="#adventures" class="nav-link">Adventures</a></li>
+        <li><a href="#restaurants" class="nav-link">Restaurants</a></li>
+        <li><a href="#churches" class="nav-link">Churches</a></li>
+        <li><a href="#neighborhoods" class="nav-link">Neighborhoods</a></li>
+        <li><a href="#lodging" class="nav-link">Lodging</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section id="history" class="section-bg py-16">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">The Rich History of Antigua</h2>
+      
+      <div class="section-container">
+        <div class="flex flex-col md:flex-row md:space-x-8 mb-12">
+          <div class="md:w-1/2">
+            <h3 class="text-2xl font-bold mb-4 section-header">Colonial Legacy</h3>
+            <p class="mb-6">Founded in 1543 as Santiago de los Caballeros de Guatemala, Antigua served as the colonial capital for more than 200 years. Nestled between three volcanoes and featuring stunning Spanish Baroque-influenced architecture, this UNESCO World Heritage site has preserved its historical beauty through centuries.</p>
+            <p>Despite devastating earthquakes that led to the capital's relocation to modern-day Guatemala City, Antigua's carefully restored colonial buildings, cobblestone streets, and ruins tell stories of a glorious past, making it one of the most well-preserved colonial cities in the Americas.</p>
+          </div>
+          <div class="md:w-1/2 mt-8 md:mt-0">
+            <div class="swiper history-swiper h-80 rounded-lg overflow-hidden">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <img src="https://www.guatemala.com/fotos/201709/Palacio-de-los-Capitanes-Generales-885x500.jpg" alt="Palace of the Captains General" class="w-full h-full object-cover">
+                </div>
+                <div class="swiper-slide">
+                  <img src="https://cdn.pixabay.com/photo/2015/11/07/11/10/antigua-1031706_1280.jpg" alt="Historical Buildings" class="w-full h-full object-cover">
+                </div>
+                <div class="swiper-slide">
+                  <img src="https://cdn.pixabay.com/photo/2016/02/19/23/12/guatemala-1211375_1280.jpg" alt="Ancient Ruins" class="w-full h-full object-cover">
+                </div>
+              </div>
+              <div class="swiper-pagination"></div>
+            </div>
+          </div>
+        </div>
+        
+        <h3 class="text-2xl font-bold mb-6 section-header">Historical Timeline</h3>
+        <div class="timeline-container py-8">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content timeline-left">
+              <h4 class="text-xl font-bold">1543</h4>
+              <p>Founded as Santiago de los Caballeros, becoming the colonial capital of Guatemala.</p>
+              <img src="https://museodeldeporte.org.gt/wp-content/uploads/2024/06/fotos-de-portada-ARTICULOS-6-1536x854.jpg" alt="Antigua Founding" class="mt-4 rounded-lg w-full h-48 object-cover">
+              <p style="font-size: 2vh; color:#333; margin:1vh;">*Oldest image taken of the city.</p>
+            </div>
+          </div>
+          
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content timeline-right">
+              <h4 class="text-xl font-bold">1717</h4>
+              <p>Major earthquake, known as "San Miguel earthquake," devastates many buildings.</p>
+              <img src="https://lahora.gt/wp-content/uploads/sites/5/2017/10/2-CULT-1-1.jpg?w=696&h=0&crop=1" alt="Earthquake Aftermath" class="mt-4 rounded-lg w-full h-48 object-cover">
+            </div>
+          </div>
+          
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content timeline-left">
+              <h4 class="text-xl font-bold">1773</h4>
+              <p>Santa Marta earthquakes destroy much of the city, leading to capital being moved to Guatemala City.</p>
+              <img src="https://lahora.gt/wp-content/uploads/sites/5/2025/07/terremoto-de-santa-marta.jpg?w=696&h=0&crop=1" alt="Santa Marta Earthquake" class="mt-4 rounded-lg w-full h-48 object-cover">
+            </div>
+          </div>
+          
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content timeline-right">
+              <h4 class="text-xl font-bold">1979</h4>
+              <p>Antigua Guatemala is designated a UNESCO World Heritage Site for its exceptional preservation of colonial architecture.</p>
+              <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/AntiguaMercedFuente.jpg/855px-AntiguaMercedFuente.jpg" alt="UNESCO Designation" class="mt-4 rounded-lg w-full h-48 object-cover">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="adventures" class="section-bg py-16">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">Out-City Adventure Sites</h2>
+      
+      <div class="section-container">
+        <p class="text-lg mb-8 text-center">Explore the breathtaking natural wonders surrounding Antigua, from volcano hikes to coffee plantations.</p>
+        
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="adventure-card">
+            <div class="overflow-hidden h-48">
+              <img src="https://www.volcandepacaya.com.gt/img/portadas/Pacaya-0.jpg" alt="Pacaya Volcano" class="w-full h-full object-cover">
+            </div>
+            <div class="p-4">
+              <h3 class="text-xl font-bold mb-2">Pacaya Volcano Hike</h3>
+              <p class="text-gray-600 mb-4">Experience the thrill of hiking an active volcano and seeing real lava flows up close.</p>
+              <button class="view-details bg-primary-turquoise text-white px-4 py-2 rounded-lg hover:bg-dark-blue transition" data-adventure="pacaya">Learn More</button>
+            </div>
+          </div>
+          
+          <div class="adventure-card">
+            <div class="overflow-hidden h-48">
+              <img src="https://tropicanahostel.com/wp-content/uploads/2023/09/alain-bonnardeaux-P6DaQH7n1VU-unsplash-scaled-e1695182843903-851x1024.jpg" alt="Acatenango Volcano" class="w-full h-full object-cover">
+            </div>
+            <div class="p-4">
+              <h3 class="text-xl font-bold mb-2">Acatenango Overnight Trek</h3>
+              <p class="text-gray-600 mb-4">Camp overnight and witness spectacular eruptions from neighboring Fuego Volcano.</p>
+              <button class="view-details bg-primary-turquoise text-white px-4 py-2 rounded-lg hover:bg-dark-blue transition" data-adventure="acatenango">Learn More</button>
+            </div>
+          </div>
+          
+          <div class="adventure-card">
+            <div class="overflow-hidden h-48">
+              <img src="https://www.mtbguatemala.com/wp-content/uploads/2019/03/p1770090-900x600.webp" alt="Coffee Plantation" class="w-full h-full object-cover">
+            </div>
+            <div class="p-4">
+              <h3 class="text-xl font-bold mb-2">Coffee Plantation Tour</h3>
+              <p class="text-gray-600 mb-4">Discover how Guatemala's world-famous coffee is grown, processed, and roasted.</p>
+              <button class="view-details bg-primary-turquoise text-white px-4 py-2 rounded-lg hover:bg-dark-blue transition" data-adventure="coffee">Learn More</button>
+            </div>
+          </div>
+          
+          <div class="adventure-card">
+            <div class="overflow-hidden h-48">
+              <img src="https://www.visitcentroamerica.com/wp-content/uploads/2025/04/Lake-Atitlan-Town-Guatemala-01.webp" alt="Lake Atitlan" class="w-full h-full object-cover">
+            </div>
+            <div class="p-4">
+              <h3 class="text-xl font-bold mb-2">Lake Atitlan Day Trip</h3>
+              <p class="text-gray-600 mb-4">Visit the stunning volcanic lake surrounded by colorful Maya villages and spectacular scenery.</p>
+              <button class="view-details bg-primary-turquoise text-white px-4 py-2 rounded-lg hover:bg-dark-blue transition" data-adventure="atitlan">Learn More</button>
+            </div>
+          </div>
+          
+          <div class="adventure-card">
+            <div class="overflow-hidden h-48">
+              <img src="https://mejitravelcr.com/wp-content/uploads/2025/07/explora-guatemala-hobbitenango-en-tu-proximo-viaje-2-1024x610.jpg" alt="Hobbitenango" class="w-full h-full object-cover">
+            </div>
+            <div class="p-4">
+              <h3 class="text-xl font-bold mb-2">Hobbitenango</h3>
+              <p class="text-gray-600 mb-4">Explore this unique eco-park inspired by The Hobbit with spectacular views and photo opportunities.</p>
+              <button class="view-details bg-primary-turquoise text-white px-4 py-2 rounded-lg hover:bg-dark-blue transition" data-adventure="hobbitenango">Learn More</button>
+            </div>
+          </div>
+          
+          <div class="adventure-card">
+            <div class="overflow-hidden h-48">
+              <img src="https://www.guatemala.com/fotos/2019/01/Mercado-de-Chichicastenango-es-uno-de-los-mas-bonitos-del-mundo-segun-Aire-Nomada-885x500.jpg" alt="Chichicastenango Market" class="w-full h-full object-cover">
+            </div>
+            <div class="p-4">
+              <h3 class="text-xl font-bold mb-2">Chichicastenango Market</h3>
+              <p class="text-gray-600 mb-4">Experience one of Central America's largest and most colorful indigenous markets.</p>
+              <button class="view-details bg-primary-turquoise text-white px-4 py-2 rounded-lg hover:bg-dark-blue transition" data-adventure="chichi">Learn More</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="restaurants" class="section-bg py-16">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">Restaurants</h2>
+      
+      <div class="section-container">
+        <div class="mb-8">
+          <h3 class="text-2xl font-bold mb-4 section-header">Culinary Experiences</h3>
+          
+          <div class="flex flex-wrap items-center justify-between mb-6">
+            <div class="flex flex-wrap mb-4 md:mb-0">
+              <button class="filter-btn cuisine-filter active mr-2 mb-2" data-cuisine="all">All</button>
+              <button class="filter-btn cuisine-filter mr-2 mb-2" data-cuisine="guatemalan">Guatemalan</button>
+              <button class="filter-btn cuisine-filter mr-2 mb-2" data-cuisine="international">International</button>
+              <button class="filter-btn cuisine-filter mr-2 mb-2" data-cuisine="fusion">Fusion</button>
+              <button class="filter-btn cuisine-filter mr-2 mb-2" data-cuisine="cafe">Cafés</button>
+            </div>
+            <div class="w-full md:w-auto flex items-center">
+              <span class="mr-3">Rating:</span>
+              <div class="flex">
+                <button class="rating-filter text-2xl text-gray-300 hover:text-accent-gold" data-rating="1">★</button>
+                <button class="rating-filter text-2xl text-gray-300 hover:text-accent-gold" data-rating="2">★</button>
+                <button class="rating-filter text-2xl text-gray-300 hover:text-accent-gold" data-rating="3">★</button>
+                <button class="rating-filter text-2xl text-gray-300 hover:text-accent-gold" data-rating="4">★</button>
+                <button class="rating-filter text-2xl text-gray-300 hover:text-accent-gold" data-rating="5">★</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 restaurants-grid">
+          <div class="restaurant-card bg-white shadow-md" data-cuisine="guatemalan" data-rating="5">
+            <img src="https://cdn.pixabay.com/photo/2018/07/14/15/27/cafe-3537801_1280.jpg" alt="Restaurante Casa Santo Domingo" class="w-full h-48 object-cover">
+            <div class="p-4">
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-bold">Casa Santo Domingo</h3>
+                <span class="bg-primary-turquoise text-white px-2 py-1 rounded text-xs">Guatemalan</span>
+              </div>
+              <div class="flex items-center mb-2">
+                <div class="stars">★★★★★</div>
+                <span class="ml-2 text-sm text-gray-600">(243 reviews)</span>
+              </div>
+              <p class="text-gray-600 mb-4">Located in a former convent, serving traditional Guatemalan dishes in a stunning historical setting.</p>
+              <div class="flex justify-between items-center">
+                <span class="text-sm"><i class="far fa-clock"></i> 12:00 PM - 10:00 PM</span>
+                <button class="view-map-btn bg-dark-blue text-white px-3 py-1 rounded-lg text-sm hover:bg-primary-turquoise transition" data-restaurant="casa-santo-domingo">View on Map</button>
+              </div>
+            </div>
+          </div>
+        
+          <div class="restaurant-card bg-white shadow-md" data-cuisine="fusion" data-rating="4">
+            <img src="https://lh3.googleusercontent.com/p/AF1QipOboPYIZQzwKu6Ud4zLs3oTLKd_WaKr6tYwwtA1=s680-w680-h510-rw" alt="Hector's Bistro" class="w-full h-48 object-cover">
+            <div class="p-4">
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-bold">Hector's Bistro</h3>
+                <span class="bg-primary-turquoise text-white px-2 py-1 rounded text-xs">Fusion</span>
+              </div>
+              <div class="flex items-center mb-2">
+                <div class="stars">★★★★☆</div>
+                <span class="ml-2 text-sm text-gray-600">(187 reviews)</span>
+              </div>
+              <p class="text-gray-600 mb-4">Intimate bistro offering fusion cuisine with a focus on fresh, local ingredients and creative presentations.</p>
+              <div class="flex justify-between items-center">
+                <span class="text-sm"><i class="far fa-clock"></i> 11:30 AM - 9:30 PM</span>
+                <button class="view-map-btn bg-dark-blue text-white px-3 py-1 rounded-lg text-sm hover:bg-primary-turquoise transition" data-restaurant="hectors-bistro">View on Map</button>
+              </div>
+            </div>
+          </div>
+          
+          <div class="restaurant-card bg-white shadow-md" data-cuisine="cafe" data-rating="4">
+            <img src="https://cdn.pixabay.com/photo/2016/11/18/14/05/brick-wall-1834784_1280.jpg" alt="Café Condesa" class="w-full h-48 object-cover">
+            <div class="p-4">
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-bold">Café Condesa</h3>
+                <span class="bg-primary-turquoise text-white px-2 py-1 rounded text-xs">Café</span>
+              </div>
+              <div class="flex items-center mb-2">
+                <div class="stars">★★★★☆</div>
+                <span class="ml-2 text-sm text-gray-600">(156 reviews)</span>
+              </div>
+              <p class="text-gray-600 mb-4">Charming café in a colonial building serving great coffee, breakfast, and homemade pastries.</p>
+              <div class="flex justify-between items-center">
+                <span class="text-sm"><i class="far fa-clock"></i> 7:00 AM - 7:00 PM</span>
+                <button class="view-map-btn bg-dark-blue text-white px-3 py-1 rounded-lg text-sm hover:bg-primary-turquoise transition" data-restaurant="cafe-condesa">View on Map</button>
+              </div>
+            </div>
+          </div>
+          
+          <div class="restaurant-card bg-white shadow-md" data-cuisine="international" data-rating="5">
+            <img src="https://cdn.pixabay.com/photo/2015/09/14/11/43/restaurant-939435_1280.jpg" alt="Tartines" class="w-full h-48 object-cover">
+            <div class="p-4">
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-bold">Tartines</h3>
+                <span class="bg-primary-turquoise text-white px-2 py-1 rounded text-xs">International</span>
+              </div>
+              <div class="flex items-center mb-2">
+                <div class="stars">★★★★★</div>
+                <span class="ml-2 text-sm text-gray-600">(112 reviews)</span>
+              </div>
+              <p class="text-gray-600 mb-4">French-inspired restaurant with an international menu featuring fresh salads, sandwiches, and wine.</p>
+              <div class="flex justify-between items-center">
+                <span class="text-sm"><i class="far fa-clock"></i> 8:00 AM - 10:00 PM</span>
+                <button class="view-map-btn bg-dark-blue text-white px-3 py-1 rounded-lg text-sm hover:bg-primary-turquoise transition" data-restaurant="tartines">View on Map</button>
+              </div>
+            </div>
+          </div>
+          
+          <div class="restaurant-card bg-white shadow-md" data-cuisine="guatemalan" data-rating="3">
+            <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0a/b6/cb/7b/interior.jpg?w=900&h=500&s=1" alt="Rincon Tipico" class="w-full h-48 object-cover">
+            <div class="p-4">
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-bold">Rincón Típico</h3>
+                <span class="bg-primary-turquoise text-white px-2 py-1 rounded text-xs">Guatemalan</span>
+              </div>
+              <div class="flex items-center mb-2">
+                <div class="stars">★★★☆☆</div>
+                <span class="ml-2 text-sm text-gray-600">(98 reviews)</span>
+              </div>
+              <p class="text-gray-600 mb-4">Authentic local cuisine at affordable prices. Try their traditional pepián and rellenitos.</p>
+              <div class="flex justify-between items-center">
+                <span class="text-sm"><i class="far fa-clock"></i> 11:00 AM - 8:00 PM</span>
+                <button class="view-map-btn bg-dark-blue text-white px-3 py-1 rounded-lg text-sm hover:bg-primary-turquoise transition" data-restaurant="rincon-tipico">View on Map</button>
+              </div>
+            </div>
+          </div>
+          
+          <div class="restaurant-card bg-white shadow-md" data-cuisine="international" data-rating="4">
+            <img src="https://cdn.pixabay.com/photo/2017/01/26/02/06/platter-2009590_1280.jpg" alt="Frida's" class="w-full h-48 object-cover">
+            <div class="p-4">
+              <div class="flex justify-between items-center mb-2">
+                <h3 class="text-xl font-bold">Frida's</h3>
+                <span class="bg-primary-turquoise text-white px-2 py-1 rounded text-xs">International</span>
+              </div>
+              <div class="flex items-center mb-2">
+                <div class="stars">★★★★☆</div>
+                <span class="ml-2 text-sm text-gray-600">(134 reviews)</span>
+              </div>
+              <p class="text-gray-600 mb-4">Mexican-inspired cuisine with colorful décor, great margaritas, and a lovely courtyard.</p>
+              <div class="flex justify-between items-center">
+                <span class="text-sm"><i class="far fa-clock"></i> 12:00 PM - 11:00 PM</span>
+                <button class="view-map-btn bg-dark-blue text-white px-3 py-1 rounded-lg text-sm hover:bg-primary-turquoise transition" data-restaurant="fridas">View on Map</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="churches" class="section-bg py-16">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">Churches & Religious Sites</h2>
+      
+      <div class="section-container">
+        <h3 class="text-2xl font-bold mb-6 section-header">Sacred Architecture</h3>
+        <p class="text-lg mb-8">Antigua is home to some of the most beautiful colonial-era churches and religious sites in the Americas:</p>
+        
+        <div class="overflow-x-auto pb-4">
+          <div class="flex church-scroll" style="min-width: min-content">
+            <div class="church-card bg-white">
+              <img src="https://cdn.republica.com/102021/1635390879196.webp?cw=1500&ch=843&extw=jpg" alt="Santa Catalina Arch" class="w-full h-48 object-cover">
+              <div class="p-4">
+                <h3 class="text-xl font-bold mb-2">Santa Catalina Arch</h3>
+                <p class="text-gray-600 mb-4">Antigua's most iconic landmark, built in the 17th century to allow nuns to cross the street without being seen in public.</p>
+                <div class="mb-4">
+                  <h4 class="font-bold text-sm mb-2">Upcoming Events:</h4>
+                  <ul class="text-sm">
+                    <li class="mb-1">• Evening Photography Tour - June 15</li>
+                    <li class="mb-1">• Historical Walking Tour - June 18</li>
+                    <li>• Sunset Market - June 20</li>
+                  </ul>
+                </div>
+                <a href="javascript:void(0)" class="inline-block bg-primary-turquoise text-white px-4 py-2 rounded-lg hover:bg-dark-blue transition">View Details</a>
+              </div>
+            </div>
+            
+            <div class="church-card bg-white">
+              <img src="https://www.guatemala.com/fotos/2020/03/Nat-Geo-compartio-fotos-de-iglesia-de-Antigua-Guatemala.png.png" alt="La Merced Church" class="w-full h-48 object-cover">
+              <div class="p-4">
+                <h3 class="text-xl font-bold mb-2">La Merced Church</h3>
+                <p class="text-gray-600 mb-4">Famous for its ornate yellow baroque façade and the largest fountain in Central America in its courtyard.</p>
+                <div class="mb-4">
+                  <h4 class="font-bold text-sm mb-2">Upcoming Events:</h4>
+                  <ul class="text-sm">
+                    <li class="mb-1">• Sunday Mass - 10:00 AM</li>
+                    <li class="mb-1">• Baroque Music Concert - June 22</li>
+                    <li>• Guided Tour - Every Wednesday</li>
+                  </ul>
+                </div>
+                <a href="javascript:void(0)" class="inline-block bg-primary-turquoise text-white px-4 py-2 rounded-lg hover:bg-dark-blue transition">View Details</a>
+              </div>
+            </div>
+      
+            <div class="church-card bg-white">
+              <img src="https://cdn.pixabay.com/photo/2020/02/15/16/09/antigua-4851087_1280.jpg" alt="San Francisco Church" class="w-full h-48 object-cover">
+              <div class="p-4">
+                <h3 class="text-xl font-bold mb-2">San Francisco Church</h3>
+                <p class="text-gray-600 mb-4">Home to the shrine of Hermano Pedro, Central America's first saint, attracting pilgrims from across the region.</p>
+                <div class="mb-4">
+                  <h4 class="font-bold text-sm mb-2">Upcoming Events:</h4>
+                  <ul class="text-sm">
+                    <li class="mb-1">• Daily Mass - 7:00 AM</li>
+                    <li class="mb-1">• Hermano Pedro Celebration - July 30</li>
+                    <li>• Ruins Tour - Every Friday</li>
+                  </ul>
+                </div>
+                <a href="javascript:void(0)" class="inline-block bg-primary-turquoise text-white px-4 py-2 rounded-lg hover:bg-dark-blue transition">View Details</a>
+              </div>
+            </div>
+            
+            <div class="church-card bg-white">
+              <img src="https://cdn.pixabay.com/photo/2017/01/14/13/12/antigua-guatemala-1979583_1280.jpg" alt="Cathedral of San José" class="w-full h-48 object-cover">
+              <div class="p-4">
+                <h3 class="text-xl font-bold mb-2">Cathedral of San José</h3>
+                <p class="text-gray-600 mb-4">The main cathedral facing the central plaza, originally built in 1541 and reconstructed after numerous earthquakes.</p>
+                <div class="mb-4">
+                  <h4 class="font-bold text-sm mb-2">Upcoming Events:</h4>
+                  <ul class="text-sm">
+                    <li class="mb-1">• Sunday Mass - 11:00 AM</li>
+                    <li class="mb-1">• Cathedral Choir - June 25</li>
+                    <li>• Architectural History Tour - Tuesdays</li>
+                  </ul>
+                </div>
+                <a href="javascript:void(0)" class="inline-block bg-primary-turquoise text-white px-4 py-2 rounded-lg hover:bg-dark-blue transition">View Details</a>
+              </div>
+            </div>
+            
+            <div class="church-card bg-white">
+              <img src="https://cdn.pixabay.com/photo/2018/10/31/20/43/church-3787067_1280.jpg" alt="Las Capuchinas" class="w-full h-48 object-cover">
+              <div class="p-4">
+                <h3 class="text-xl font-bold mb-2">Las Capuchinas</h3>
+                <p class="text-gray-600 mb-4">Former convent with a unique circular tower and well-preserved ruins offering insight into convent life.</p>
+                <div class="mb-4">
+                  <h4 class="font-bold text-sm mb-2">Upcoming Events:</h4>
+                  <ul class="text-sm">
+                    <li class="mb-1">• Evening Tours - Thursdays</li>
+                    <li class="mb-1">• Historical Exhibition - June-August</li>
+                    <li>• Classical Guitar Concert - June 30</li>
+                  </ul>
+                </div>
+                <a href="javascript:void(0)" class="inline-block bg-primary-turquoise text-white px-4 py-2 rounded-lg hover:bg-dark-blue transition">View Details</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="neighborhoods" class="section-bg py-16">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">Neighborhoods</h2>
+      
+      <div class="section-container">
+        <h3 class="text-2xl font-bold mb-6 section-header">Explore Antigua's Unique Areas</h3>
+        
+        <div class="map-container mb-10" id="neighborhood-map">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d30893.593790401887!2d-90.75441991786752!3d14.559184886978102!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85890e74b0250b15%3A0xf786ba2b2903723d!2sAntigua%20Guatemala!5e0!3m2!1ses!2sgt!4v1770517989258!5m2!1ses!2sgt" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="w-full h-full object-cover"></iframe>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="neighborhood-card bg-white shadow-md" data-neighborhood="el-centro">
+            <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0f/8e/8f/74/photo3jpg.jpg?w=700&h=400&s=1" alt="El Centro" class="w-full h-48 object-cover">
+            <div class="p-4">
+              <h3 class="text-xl font-bold mb-2">El Centro</h3>
+              <p class="text-gray-600 mb-4">The historic heart of Antigua, surrounding the Central Park (Parque Central).</p>
+              <ul class="text-sm">
+                <li class="mb-1"><i class="fas fa-star text-accent-gold mr-2"></i> Main Cathedral and central plaza</li>
+                <li class="mb-1"><i class="fas fa-star text-accent-gold mr-2"></i> Best restaurants and cafés</li>
+                <li><i class="fas fa-star text-accent-gold mr-2"></i> Major colonial buildings and museums</li>
+              </ul>
+            </div>
+          </div>
+          
+          <div class="neighborhood-card bg-white shadow-md" data-neighborhood="san-sebastian">
+            <img src="https://www.guatemala.com/fotos/2024/07/Parques-de-Antigua-Guatemala-885x500.jpg" alt="San Sebastián" class="w-full h-48 object-cover">
+            <div class="p-4">
+              <h3 class="text-xl font-bold mb-2">San Sebastián</h3>
+              <p class="text-gray-600 mb-4">Charming residential area northwest of the center with local character.</p>
+              <ul class="text-sm">
+                <li class="mb-1"><i class="fas fa-star text-accent-gold mr-2"></i> San Sebastián Church and park</li>
+                <li class="mb-1"><i class="fas fa-star text-accent-gold mr-2"></i> Local markets and authentic food</li>
+                <li><i class="fas fa-star text-accent-gold mr-2"></i> Less touristy atmosphere</li>
+              </ul>
+            </div>
+          </div>
+          
+          <div class="neighborhood-card bg-white shadow-md" data-neighborhood="santa-ana">
+            <img src="https://www.spanishacademyantiguena.com/assets/design/blogs/level3/santa-ana-03.jpg" alt="Santa Ana" class="w-full h-48 object-cover">
+            <div class="p-4">
+              <h3 class="text-xl font-bold mb-2">Santa Ana</h3>
+              <p class="text-gray-600 mb-4">Residential neighborhood east of the center with beautiful views.</p>
+              <ul class="text-sm">
+                <li class="mb-1"><i class="fas fa-star text-accent-gold mr-2"></i> Santa Ana Church and ruins</li>
+                <li class="mb-1"><i class="fas fa-star text-accent-gold mr-2"></i> Cerro de la Cruz viewpoint access</li>
+                <li><i class="fas fa-star text-accent-gold mr-2"></i> Boutique hotels and guesthouses</li>
+              </ul>
+            </div>
+          </div>
+          
+          <div class="neighborhood-card bg-white shadow-md" data-neighborhood="jocotenango">
+            <img src="https://www.spanishacademyantiguena.com/assets/design/blogs/level3/jocotenango-03.jpg" alt="Jocotenango" class="w-full h-48 object-cover">
+            <div class="p-4">
+              <h3 class="text-xl font-bold mb-2">Jocotenango</h3>
+              <p class="text-gray-600 mb-4">Northern suburb that's technically its own town but feels like part of Antigua.</p>
+              <ul class="text-sm">
+                <li class="mb-1"><i class="fas fa-star text-accent-gold mr-2"></i> Local food markets with lower prices</li>
+                <li class="mb-1"><i class="fas fa-star text-accent-gold mr-2"></i> La Azotea Cultural Center</li>
+                <li><i class="fas fa-star text-accent-gold mr-2"></i> More affordable accommodations</li>
+              </ul>
+            </div>
+          </div>
+          
+          <div class="neighborhood-card bg-white shadow-md" data-neighborhood="ciudad-vieja">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Ciudad_Vieja_-_Skyline.jpg/330px-Ciudad_Vieja_-_Skyline.jpg" alt="Ciudad Vieja" class="w-full h-48 object-cover">
+            <div class="p-4">
+              <h3 class="text-xl font-bold mb-2">Ciudad Vieja</h3>
+              <p class="text-gray-600 mb-4">The original Spanish capital before Antigua, located about 5 km southwest.</p>
+              <ul class="text-sm">
+                <li class="mb-1"><i class="fas fa-star text-accent-gold mr-2"></i> Original colonial architecture</li>
+                <li class="mb-1"><i class="fas fa-star text-accent-gold mr-2"></i> Authentic local experience</li>
+                <li><i class="fas fa-star text-accent-gold mr-2"></i> Beautiful surrounding landscape</li>
+              </ul>
+            </div>
+          </div>
+          
+          <div class="neighborhood-card bg-white shadow-md" data-neighborhood="san-felipe">
+            <img src="https://i0.wp.com/okantigua.com/wp-content/uploads/2014/03/San-Felipe-UnwireMe.jpg?w=1024&ssl=1" alt="San Felipe de Jesús" class="w-full h-48 object-cover">
+            <div class="p-4">
+              <h3 class="text-xl font-bold mb-2">San Felipe de Jesús</h3>
+              <p class="text-gray-600 mb-4">Quiet village north of Antigua known for its church and medicinal waters.</p>
+              <ul class="text-sm">
+                <li class="mb-1"><i class="fas fa-star text-accent-gold mr-2"></i> Famous colonial church</li>
+                <li class="mb-1"><i class="fas fa-star text-accent-gold mr-2"></i> Thermal water fountains</li>
+                <li><i class="fas fa-star text-accent-gold mr-2"></i> Peaceful atmosphere away from tourist crowds</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="lodging" class="section-bg py-16">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">Places to Stay</h2>
+      
+      <div class="section-container decorative-border">
+        <h3 class="text-2xl font-bold mb-8 section-header">Find Your Perfect Accommodation</h3>
+        
+        <div class="mb-8 p-6 bg-gray-50 rounded-lg">
+          <h4 class="font-bold mb-4">Your Search Filters:</h4>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-6">
+            <div>
+              <label class="block text-sm font-medium mb-2">Check-in / Check-out</label>
+              <input type="text" id="daterange" class="w-full p-2 border rounded-md" placeholder="Select dates">
+            </div>
+            
+            <div>
+              <label class="block text-sm font-medium mb-2">Guests</label>
+              <div class="flex">
+                <select id="adults" class="w-1/2 p-2 border rounded-l-md">
+                  <option value="1">1 Adult</option>
+                  <option value="2" selected>2 Adults</option>
+                  <option value="3">3 Adults</option>
+                  <option value="4">4 Adults</option>
+                </select>
+                <select id="children" class="w-1/2 p-2 border rounded-r-md">
+                  <option value="0" selected>0 Children</option>
+                  <option value="1">1 Child</option>
+                  <option value="2">2 Children</option>
+                  <option value="3">3 Children</option>
+                </select>
+              </div>
+            </div>
+            
+            <div>
+              <label class="block text-sm font-medium mb-2">Neighborhood</label>
+              <select id="neighborhood" class="w-full p-2 border rounded-md">
+                <option value="">All Areas</option>
+                <option value="el-centro">El Centro</option>
+                <option value="san-sebastian">San Sebastián</option>
+                <option value="santa-ana">Santa Ana</option>
+                <option value="jocotenango">Jocotenango</option>
+              </select>
+            </div>
+            
+            <div>
+              <label class="block text-sm font-medium mb-2">Price Range</label>
+              <div id="price-range" class="range-slider"></div>
+              <div class="flex justify-between mt-2">
+                <span id="price-min">$0</span>
+                <span id="price-max">$500+</span>
+              </div>
+            </div>
+            
+            <div>
+              <label class="block text-sm font-medium mb-2">Minimum Rating</label>
+              <div class="flex">
+                <button class="min-rating-btn p-2 border w-1/5 text-center" data-rating="1">★</button>
+                <button class="min-rating-btn p-2 border w-1/5 text-center" data-rating="2">★★</button>
+                <button class="min-rating-btn p-2 border w-1/5 text-center" data-rating="3">★★★</button>
+                <button class="min-rating-btn p-2 border w-1/5 text-center active" data-rating="4">★★★★</button>
+                <button class="min-rating-btn p-2 border w-1/5 text-center" data-rating="5">★★★★★</button>
+              </div>
+            </div>
+            
+            <div class="flex items-end">
+              <button id="search-lodging" class="w-full bg-secondary-coral text-white p-2 rounded-md font-bold hover:bg-dark-blue transition">
+                Search
+              </button>
+            </div>
+          </div>
+          
+          <div id="recent-searches">
+            <h4 class="text-sm font-medium mb-2">Recent Searches:</h4>
+            <div class="flex flex-wrap">
+              <div class="filter-pill">
+                <span>Jun 10-15, 2 Adults, El Centro</span>
+                <span class="remove">×</span>
+              </div>
+              <div class="filter-pill">
+                <span>Jul 5-12, Family Trip</span>
+                <span class="remove">×</span>
+              </div>
+              <div class="filter-pill">
+                <span>Aug 20-25, San Sebastián</span>
+                <span class="remove">×</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="border-b border-gray-200 mb-6">
+          <div class="flex">
+            <button class="tab-button active" data-target="booking">Booking.com</button>
+            <button class="tab-button" data-target="airbnb">Airbnb</button>
+          </div>
+        </div>
+        
+        <div class="tab-content active" id="booking-tab">
+          <div class="p-4 bg-gray-50 rounded-lg mb-6 text-center">
+            <p class="text-lg font-bold mb-2">Booking.com Search Results</p>
+            <p class="text-gray-600">Showing accommodations in Antigua Guatemala based on your filters.</p>
+          </div>
+          
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Hotel 1 -->
+            <div class="bg-white rounded-lg overflow-hidden shadow-md">
+              <div class="relative">
+                <img src="https://cdn.pixabay.com/photo/2020/10/18/09/16/bedroom-5664221_1280.jpg" alt="Hotel Casa Santo Domingo" class="w-full h-48 object-cover">
+                <div class="absolute top-2 right-2 bg-primary-turquoise text-white px-2 py-1 rounded text-sm">9.3</div>
+              </div>
+              <div class="p-4">
+                <h3 class="text-lg font-bold">Hotel Casa Santo Domingo</h3>
+                <p class="text-sm text-gray-600 mb-2">El Centro • 0.2 mi from center</p>
+                <div class="stars mb-2">★★★★★</div>
+                <div class="flex flex-wrap mb-3">
+                  <span class="bg-gray-100 text-xs rounded-full px-2 py-1 mr-1 mb-1">Pool</span>
+                  <span class="bg-gray-100 text-xs rounded-full px-2 py-1 mr-1 mb-1">Spa</span>
+                  <span class="bg-gray-100 text-xs rounded-full px-2 py-1 mr-1 mb-1">Restaurant</span>
+                </div>
+                <div class="flex justify-between items-center">
+                  <div>
+                    <span class="text-xs text-gray-500">From</span>
+                    <p class="text-xl font-bold">$199<span class="text-sm font-normal">/night</span></p>
+                  </div>
+                  <a href="https://www.booking.com" target="_blank" rel="noopener noreferrer" class="bg-dark-blue text-white px-3 py-1 rounded-lg text-sm hover:bg-primary-turquoise transition">View Deal</a>
+                </div>
+              </div>
+            </div>
+            
+            <div class="bg-white rounded-lg overflow-hidden shadow-md">
+              <div class="relative">
+                <img src="https://cdn.pixabay.com/photo/2018/02/24/17/17/window-3178666_1280.jpg" alt="Porta Hotel Antigua" class="w-full h-48 object-cover">
+                <div class="absolute top-2 right-2 bg-primary-turquoise text-white px-2 py-1 rounded text-sm">8.9</div>
+              </div>
+              <div class="p-4">
+                <h3 class="text-lg font-bold">Porta Hotel Antigua</h3>
+                <p class="text-sm text-gray-600 mb-2">San Sebastián • 0.5 mi from center</p>
+                <div class="stars mb-2">★★★★☆</div>
+                <div class="flex flex-wrap mb-3">
+                  <span class="bg-gray-100 text-xs rounded-full px-2 py-1 mr-1 mb-1">Pool</span>
+                  <span class="bg-gray-100 text-xs rounded-full px-2 py-1 mr-1 mb-1">Free WiFi</span>
+                  <span class="bg-gray-100 text-xs rounded-full px-2 py-1 mr-1 mb-1">Breakfast</span>
+                </div>
+                <div class="flex justify-between items-center">
+                  <div>
+                    <span class="text-xs text-gray-500">From</span>
+                    <p class="text-xl font-bold">$159<span class="text-sm font-normal">/night</span></p>
+                  </div>
+                  <a href="https://www.booking.com" target="_blank" rel="noopener noreferrer" class="bg-dark-blue text-white px-3 py-1 rounded-lg text-sm hover:bg-primary-turquoise transition">View Deal</a>
+                </div>
+              </div>
+            </div>
+            
+            <div class="bg-white rounded-lg overflow-hidden shadow-md">
+              <div class="relative">
+                <img src="https://cdn.pixabay.com/photo/2015/11/06/11/45/interior-1026452_1280.jpg" alt="Hotel Camino Real" class="w-full h-48 object-cover">
+                <div class="absolute top-2 right-2 bg-primary-turquoise text-white px-2 py-1 rounded text-sm">8.7</div>
+              </div>
+              <div class="p-4">
+                <h3 class="text-lg font-bold">Hotel Camino Real</h3>
+                <p class="text-sm text-gray-600 mb-2">El Centro • 0.3 mi from center</p>
+                <div class="stars mb-2">★★★★☆</div>
+                <div class="flex flex-wrap mb-3">
+                  <span class="bg-gray-100 text-xs rounded-full px-2 py-1 mr-1 mb-1">Garden</span>
+                  <span class="bg-gray-100 text-xs rounded-full px-2 py-1 mr-1 mb-1">Restaurant</span>
+                  <span class="bg-gray-100 text-xs rounded-full px-2 py-1 mr-1 mb-1">Bar</span>
+                </div>
+                <div class="flex justify-between items-center">
+                  <div>
+                    <span class="text-xs text-gray-500">From</span>
+                    <p class="text-xl font-bold">$139<span class="text-sm font-normal">/night</span></p>
+                  </div>
+                  <a href="https://www.booking.com" target="_blank" rel="noopener noreferrer" class="bg-dark-blue text-white px-3 py-1 rounded-lg text-sm hover:bg-primary-turquoise transition">View Deal</a>
+                </div>
+              </div>
+            </div>
+            
+            <div class="col-span-1 md:col-span-2 lg:col-span-3 text-center py-4">
+              <a href="https://www.booking.com" target="_blank" rel="noopener noreferrer" class="inline-block bg-primary-turquoise text-white px-6 py-3 rounded-lg hover:bg-dark-blue transition">View All Results on Booking.com</a>
+            </div>
+          </div>
+        </div>
+        
+        <div class="tab-content" id="airbnb-tab">
+          <div class="p-4 bg-gray-50 rounded-lg mb-6 text-center">
+            <p class="text-lg font-bold mb-2">Airbnb Search Results</p>
+            <p class="text-gray-600">Showing unique stays in Antigua Guatemala based on your filters.</p>
+          </div>
+          
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="bg-white rounded-lg overflow-hidden shadow-md">
+              <div class="relative">
+                <img src="https://cdn.pixabay.com/photo/2016/11/18/17/20/living-room-1835923_1280.jpg" alt="Colonial Apartment" class="w-full h-48 object-cover">
+                <div class="absolute top-2 right-2 bg-white px-2 py-1 rounded text-xs font-bold">Superhost</div>
+              </div>
+              <div class="p-4">
+                <div class="flex justify-between items-center mb-2">
+                  <h3 class="text-lg font-bold">Colonial Apartment in El Centro</h3>
+                  <div class="flex items-center">
+                    <span class="text-sm mr-1">4.98</span>
+                    <span class="text-accent-gold">★</span>
+                  </div>
+                </div>
+                <p class="text-sm text-gray-600 mb-3">Entire apartment • 2 bedrooms • 4 guests</p>
+                <div class="flex flex-wrap mb-3">
+                  <span class="bg-gray-100 text-xs rounded-full px-2 py-1 mr-1 mb-1">Wifi</span>
+                  <span class="bg-gray-100 text-xs rounded-full px-2 py-1 mr-1 mb-1">Kitchen</span>
+                  <span class="bg-gray-100 text-xs rounded-full px-2 py-1 mr-1 mb-1">Patio</span>
+                </div>
+                <div class="flex justify-between items-center">
+                  <p class="text-xl font-bold">$89<span class="text-sm font-normal">/night</span></p>
+                  <a href="https://www.airbnb.com" target="_blank" rel="noopener noreferrer" class="bg-dark-blue text-white px-3 py-1 rounded-lg text-sm hover:bg-primary-turquoise transition">View</a>
+                </div>
+              </div>
+            </div>
+            
+            <div class="bg-white rounded-lg overflow-hidden shadow-md">
+              <div class="relative">
+                <img src="https://cdn.pixabay.com/photo/2018/08/06/20/58/bedroom-3589584_1280.jpg" alt="Luxury Villa" class="w-full h-48 object-cover">
+                <div class="absolute top-2 right-2 bg-white px-2 py-1 rounded text-xs font-bold">Superhost</div>
+              </div>
+              <div class="p-4">
+                <div class="flex justify-between items-center mb-2">
+                  <h3 class="text-lg font-bold">Luxury Villa with Volcano View</h3>
+                  <div class="flex items-center">
+                    <span class="text-sm mr-1">4.96</span>
+                    <span class="text-accent-gold">★</span>
+                  </div>
+                </div>
+                <p class="text-sm text-gray-600 mb-3">Entire villa • 3 bedrooms • 6 guests</p>
+                <div class="flex flex-wrap mb-3">
+                  <span class="bg-gray-100 text-xs rounded-full px-2 py-1 mr-1 mb-1">Pool</span>
+                  <span class="bg-gray-100 text-xs rounded-full px-2 py-1 mr-1 mb-1">Garden</span>
+                  <span class="bg-gray-100 text-xs rounded-full px-2 py-1 mr-1 mb-1">Hot tub</span>
+                </div>
+                <div class="flex justify-between items-center">
+                  <p class="text-xl font-bold">$239<span class="text-sm font-normal">/night</span></p>
+                  <a href="https://www.airbnb.com" target="_blank" rel="noopener noreferrer" class="bg-dark-blue text-white px-3 py-1 rounded-lg text-sm hover:bg-primary-turquoise transition">View</a>
+                </div>
+              </div>
+            </div>
+            
+            <div class="bg-white rounded-lg overflow-hidden shadow-md">
+              <div class="relative">
+                <img src="https://cdn.pixabay.com/photo/2016/11/18/17/41/bed-1836010_1280.jpg" alt="Cozy Room" class="w-full h-48 object-cover">
+              </div>
+              <div class="p-4">
+                <div class="flex justify-between items-center mb-2">
+                  <h3 class="text-lg font-bold">Cozy Room in Historic House</h3>
+                  <div class="flex items-center">
+                    <span class="text-sm mr-1">4.85</span>
+                    <span class="text-accent-gold">★</span>
+                  </div>
+                </div>
+                <p class="text-sm text-gray-600 mb-3">Private room • 1 bed • 2 guests</p>
+                <div class="flex flex-wrap mb-3">
+                  <span class="bg-gray-100 text-xs rounded-full px-2 py-1 mr-1 mb-1">Wifi</span>
+                  <span class="bg-gray-100 text-xs rounded-full px-2 py-1 mr-1 mb-1">Breakfast</span>
+                  <span class="bg-gray-100 text-xs rounded-full px-2 py-1 mr-1 mb-1">Terrace</span>
+                </div>
+                <div class="flex justify-between items-center">
+                  <p class="text-xl font-bold">$45<span class="text-sm font-normal">/night</span></p>
+                  <a href="https://www.airbnb.com" target="_blank" rel="noopener noreferrer" class="bg-dark-blue text-white px-3 py-1 rounded-lg text-sm hover:bg-primary-turquoise transition">View</a>
+                </div>
+              </div>
+            </div>
+            
+            <div class="col-span-1 md:col-span-2 lg:col-span-3 text-center py-4">
+              <a href="https://www.airbnb.com" target="_blank" rel="noopener noreferrer" class="inline-block bg-primary-turquoise text-white px-6 py-3 rounded-lg hover:bg-dark-blue transition">View All Results on Airbnb</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer-styles">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div>
+          <h3 class="text-xl font-bold mb-4">Discover Antigua Guatemala</h3>
+          <p class="mb-4">Your ultimate guide to exploring the colonial gem of Central America. Plan your perfect trip with our comprehensive information.</p>
+          <div class="flex space-x-4">
+            <a href="javascript:void(0)" class="text-white hover:text-accent-gold transition"><i class="fab fa-facebook-f"></i></a>
+            <a href="javascript:void(0)" class="text-white hover:text-accent-gold transition"><i class="fab fa-instagram"></i></a>
+            <a href="javascript:void(0)" class="text-white hover:text-accent-gold transition"><i class="fab fa-twitter"></i></a>
+            <a href="javascript:void(0)" class="text-white hover:text-accent-gold transition"><i class="fab fa-pinterest"></i></a>
+          </div>
+        </div>
+        
+        <div>
+          <h3 class="text-xl font-bold mb-4">Quick Links</h3>
+          <ul class="space-y-2">
+            <li><a href="#history" class="text-white hover:text-accent-gold transition">History</a></li>
+            <li><a href="#adventures" class="text-white hover:text-accent-gold transition">Adventures</a></li>
+            <li><a href="#restaurants" class="text-white hover:text-accent-gold transition">Restaurants</a></li>
+            <li><a href="#museums" class="text-white hover:text-accent-gold transition">Museums</a></li>
+            <li><a href="#churches" class="text-white hover:text-accent-gold transition">Churches</a></li>
+            <li><a href="#neighborhoods" class="text-white hover:text-accent-gold transition">Neighborhoods</a></li>
+            <li><a href="#lodging" class="text-white hover:text-accent-gold transition">Lodging</a></li>
+          </ul>
+        </div>
+        
+        <div>
+          <h3 class="text-xl font-bold mb-4">Contact Information</h3>
+          <p class="mb-2"><i class="fas fa-map-marker-alt mr-2"></i> Antigua Guatemala Tourist Office</p>
+          <p class="mb-2"><i class="fas fa-phone mr-2"></i> +502 7832-3767</p>
+          <p class="mb-4"><i class="fas fa-envelope mr-2"></i> info@antiguaguatemala.com</p>
+          <p class="text-sm">For the most updated information on COVID-19 protocols and travel requirements, please visit the official Guatemala Tourism website.</p>
+        </div>
+      </div>
+      
+      <div class="border-t border-gray-700 mt-8 pt-8 text-center">
+        <p>&copy; 2025 Discover Antigua Guatemala. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal" id="adventure-modal">
+    <div class="modal-content">
+      <div class="flex justify-between items-center mb-4">
+        <h3 class="text-2xl font-bold" id="modal-title">Adventure Details</h3>
+        <button class="close-modal text-2xl">&times;</button>
+      </div>
+      <div class="mb-4">
+        <img id="modal-image" src="" alt="Adventure" class="w-full h-64 object-cover rounded-lg">
+      </div>
+      <div id="modal-content"></div>
+      <div class="mt-6 text-center">
+        <button class="close-modal bg-primary-turquoise text-white px-6 py-2 rounded-lg hover:bg-dark-blue transition">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="map-modal">
+    <div class="modal-content">
+      <div class="flex justify-between items-center mb-4">
+        <h3 class="text-2xl font-bold" id="map-modal-title">Restaurant Location</h3>
+        <button class="close-modal text-2xl">&times;</button>
+      </div>
+      <div class="mb-4 h-80" id="map-container">
+        <img src="https://cdn.pixabay.com/photo/2018/01/31/05/43/web-3120321_1280.png" alt="Map" class="w-full h-full object-cover">
+      </div>
+      <div id="map-modal-content"></div>
+      <div class="mt-6 text-center">
+        <button class="close-modal bg-primary-turquoise text-white px-6 py-2 rounded-lg hover:bg-dark-blue transition">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/moment/moment.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/daterangepicker/daterangepicker.min.js"></script>
+</body>
+</html>
